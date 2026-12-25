@@ -3,7 +3,7 @@
 
 package:
   name: r-mbest
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b0f408c57ef7671657f745373db7de1338eec4501cba7a66c5d9c13c3d9ed20f
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
